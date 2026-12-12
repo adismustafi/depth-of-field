@@ -10,7 +10,7 @@ A web app to figure out the depth of field of a camera and lens: adjust aperture
 
 ## What this fork adds
 
-Changes by [Mustafi Studio](https://github.com/adismustafi):
+Changes by [Mustafi Studio](https://github.com/mustafi-studio):
 
 - **12 languages:** German, Bosnian, Serbian, Albanian, English, Turkish, Spanish, French, Russian, Japanese, Chinese (Mandarin), Korean
 - **Camera & lens picker:** Panasonic, Sony, Canon, Nikon (with Sigma and Tamron lenses), plus DJI (Osmo, action cams, drones) and Insta360. Selecting a lens limits focal length and aperture to what it can do.
