@@ -1,6 +1,6 @@
 # Depth of Field & Exposure Simulator
 
-**Live:** https://ado-prog.github.io/depth-of-field/
+**Live:** https://adismustafi.github.io/depth-of-field/
 
 > **Credit:** This is a fork of [jherr/depth-of-field](https://github.com/jherr/depth-of-field) by [Jack Herrington](https://github.com/jherr). The original depth-of-field simulator, its calculations and graphics are his work; this fork only adds features on top. All credit for the original project goes to him. Original live demo: https://jherr.github.io/depth-of-field/
 >
@@ -10,7 +10,7 @@ A web app to figure out the depth of field of a camera and lens: adjust aperture
 
 ## What this fork adds
 
-Changes by [Mustafi Studio](https://github.com/Ado-prog):
+Changes by [Mustafi Studio](https://github.com/adismustafi):
 
 - **12 languages:** German, Bosnian, Serbian, Albanian, English, Turkish, Spanish, French, Russian, Japanese, Chinese (Mandarin), Korean
 - **Camera & lens picker:** Panasonic, Sony, Canon, Nikon (with Sigma and Tamron lenses), plus DJI (Osmo, action cams, drones) and Insta360. Selecting a lens limits focal length and aperture to what it can do.
